@@ -9,29 +9,42 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="assets/style.css">
 </head>
-<!-- Lightbox -->
-<div id="lightbox" class="lightbox" aria-hidden="true">
-  <img id="lightbox-img" alt="">
-</div>
 <body>
-  <!-- Header -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Publication figure" aria-hidden="true">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close figure">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <img id="lightbox-img" alt="">
+  </div>
+
   <header class="header">
     <div class="header-inner">
-      <div class="brandblock">
-        <div class="name">Shanu Kumar</div>
-        <div class="tagline">PhD @ Mohamed bin Zayed University of Artificial Intelligence</div>
-      </div>
+      <a class="site-brand" href="#about" aria-label="Shanu Kumar, home">
+        <span class="brand-mark" aria-hidden="true">SK</span>
+        <span class="brandblock">
+          <span class="name">Shanu Kumar</span>
+          <span class="tagline">PhD Researcher · MBZUAI</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#research">Research</a>
+        <a href="#updates">Updates</a>
+        <a href="#publications">Publications</a>
+      </nav>
 
       <div class="contact-icons">
         <a href="mailto:shanu.kumar@mbzuai.ac.ae" class="icon-btn" title="Email" aria-label="Email">
           <i class="fa-solid fa-envelope"></i>
         </a>
 
-        <a href="https://scholar.google.com/citations?user=PR_Xi0EAAAAJ&hl=en"
+        <a href="https://scholar.google.com/citations?user=PR_Xi0EAAAAJ&amp;hl=en"
           class="icon-btn" title="Google Scholar" aria-label="Google Scholar"
           target="_blank" rel="noopener">
           <i class="fa-solid fa-graduation-cap"></i>
@@ -41,44 +54,61 @@
           <i class="fa-brands fa-github"></i>
         </a>
 
-        <a href="https://www.linkedin.com/in/sshanu" class="icon-btn" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener">
-          <i class="fa-brands fa-linkedin"></i>
+        <a href="curriculum_vitae.pdf" class="cv-btn" title="Curriculum vitae" aria-label="Curriculum vitae">
+          <span>CV</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
         </a>
-
-        <a href="https://twitter.com/Sshanukr" class="icon-btn" title="Twitter/X" aria-label="Twitter/X" target="_blank" rel="noopener">
-          <i class="fa-brands fa-x-twitter"></i>
-        </a>
-
-        <!-- CV as TEXT -->
-        <a href="curriculum_vitae.pdf" class="cv-btn" title="CV" aria-label="CV">CV</a>
       </div>
     </div>
   </header>
 
-  <!-- Main -->
-  <main class="container">
-    <!-- Intro -->
-    <section class="intro">
+  <main id="main-content" class="container">
+    <section id="about" class="intro" aria-labelledby="about-title">
       <div class="intro-header">
-        <img
-          src="images/profile_pic.jpg"
-          alt="Shanu Kumar"
-          class="profile-img"
-          onerror="this.onerror=null;this.src='images/paper_default.png';"
-        >
-
         <div class="intro-text">
-          <h1>About Me</h1>
+          <div class="eyebrow"><span></span> Multilingual AI · Vision-language models · Interpretability</div>
+          <h1 id="about-title">Shanu Kumar</h1>
+          <p class="hero-role">PhD researcher building AI systems that reason across languages, modalities, and people.</p>
 
-          <div class="bio">
-            I am a first year PhD student at <span class="copper">MBZUAI</span>, advised by
+          <div class="bio hero-bio">
+            I am a first-year PhD student at <span class="copper">MBZUAI</span>, advised by
             <a href="https://mbzuai.ac.ae/study/faculty/yova-kementchedjhieva/" target="_blank" rel="noopener"><b>Prof. Yova Kementchedjhieva</b></a>
             and
             <a href="https://mbzuai.ac.ae/study/faculty/kentaro-inui/" target="_blank" rel="noopener"><b>Prof. Kentaro Inui</b></a>.
             I work on vision–language models, with a focus on personalization, alignment, spatial reasoning, and interpretability.
           </div>
 
-          <div class="bio">
+          <div class="hero-actions">
+            <a class="action-btn action-primary" href="#publications">
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+              <span>Publications</span>
+            </a>
+            <a class="action-btn action-secondary" href="curriculum_vitae.pdf">
+              <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+              <span>View CV</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="profile-figure">
+          <div class="profile-frame">
+            <img
+              src="images/profile_pic.jpg"
+              alt="Portrait of Shanu Kumar"
+              class="profile-img"
+              onerror="this.onerror=null;this.src='images/paper_default.png';"
+            >
+          </div>
+          <figcaption>
+            <span>PhD · MBZUAI</span>
+            <span>Microsoft · 2019–2025</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="background-note">
+        <span class="background-label">Background</span>
+        <div class="bio">
             Previously, I was a Data &amp; Applied Scientist at <span class="copper">Microsoft</span> (2019–2025). I worked closely with
             <a href="https://mbzuai.ac.ae/study/faculty/monojit-choudhury/" target="_blank" rel="noopener"><b>Prof. Monojit Choudhury</b></a>
             and
@@ -90,48 +120,50 @@
             I completed my <b>B.Tech.</b> in Electrical Engineering at <span class="copper">IIT Kanpur</span>, where I was awarded the <b>Silver Medal</b>. I worked there under <a href="https://vinaypn.github.io/" target="_blank" rel="noopener"><b>Prof. Vinay P. Namboodiri</b></a>, which led to my first full conference paper at CVPR.
             Outside research, I’m usually trekking or doing photography, occasionally claiming I am collecting data while mostly just admiring the view.
             More in my <a href="curriculum_vitae.pdf"><b>CV</b></a>.
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- Research -->
-    <section class="section">
-      <div class="section-head" onclick="toggleSection(this)">
-        <h2>Current Research Focus</h2>
-        <span class="toggle-btn">Hide</span>
-      </div>
+    <section id="research" class="section">
+      <button class="section-head" type="button" aria-expanded="true">
+        <span class="section-title"><span class="section-index">01</span><span>Current Research Focus</span></span>
+        <span class="toggle-btn" aria-hidden="true"><i class="fa-solid fa-chevron-up"></i></span>
+      </button>
 
-      <div class="section-content" style="max-height: 1200px;">
+      <div class="section-content">
         <div class="section-content-inner">
           <div class="research-item">
+            <span class="research-number">01</span>
+            <div>
             <h3>Improving Visual Alignment in Vision–Language Models</h3>
             <p>
               I am working on making VLMs align visual and textual representations more <b>reliably</b> and <b>earlier</b> in the network,
               so vision can actually influence reasoning instead of arriving late to the party.
             </p>
+            </div>
           </div>
 
           <div class="research-item">
+            <span class="research-number">02</span>
+            <div>
             <h3>Temporal Personalization (usable for Jarvis)</h3>
             <p>
               I am exploring <b>temporal personalization</b>: modeling preferences and context that change over time,
               so assistants can be helpful in a way that feels natural.
             </p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-<!-- Updates -->
-<section class="section">
-  <div class="section-head" onclick="toggleSection(this)">
-    <h2>Recent Updates</h2>
-    <span class="toggle-btn">Hide</span>
-  </div>
+<section id="updates" class="section">
+  <button class="section-head" type="button" aria-expanded="true">
+    <span class="section-title"><span class="section-index">02</span><span>Recent Updates</span></span>
+    <span class="toggle-btn" aria-hidden="true"><i class="fa-solid fa-chevron-up"></i></span>
+  </button>
 
-  <!-- open by default -->
-  <div class="section-content" style="max-height: 1000px;">
+  <div class="section-content">
     <div class="section-content-inner">
       <!-- SCROLL BOX -->
       <div class="updates-box">
@@ -205,16 +237,19 @@
   </div>
 </section>
 
-    <!-- Publications -->
-<section class="section">
-  <div class="section-head" onclick="toggleSection(this)">
-    <h2>Publications</h2>
-    <span class="toggle-btn">Hide</span>
-  </div>
+<section id="publications" class="section publications-section">
+  <button class="section-head" type="button" aria-expanded="true">
+    <span class="section-title"><span class="section-index">03</span><span>Publications</span></span>
+    <span class="toggle-btn" aria-hidden="true"><i class="fa-solid fa-chevron-up"></i></span>
+  </button>
 
-  <!-- open by default -->
-  <div class="section-content" style="max-height: 9000px;">
+  <div class="section-content">
     <div class="section-content-inner">
+
+      <div class="pub-toolbar">
+        <div id="pub-filter" class="pub-filter" role="group" aria-label="Filter publications by year"></div>
+        <div id="pub-count" class="pub-count" aria-live="polite"></div>
+      </div>
 
       <div class="pub-year">2026</div>
 
@@ -532,10 +567,26 @@
 
   </main>
 
-  <!-- Footer -->
   <footer class="footer">
-    <div class="footer-inner">© 2026 Shanu Kumar</div>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-name">Shanu Kumar</div>
+        <div class="footer-note">Researching reliable, multilingual, and human-centered AI.</div>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:shanu.kumar@mbzuai.ac.ae">Email</a>
+        <a href="https://scholar.google.com/citations?user=PR_Xi0EAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a>
+        <a href="https://github.com/Sshanu" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/sshanu" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://twitter.com/Sshanukr" target="_blank" rel="noopener">X</a>
+      </div>
+      <div class="footer-copy">© 2026</div>
+    </div>
   </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
 
   <script src="assets/site.js"></script>
 </body>
