@@ -9,15 +9,17 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&amp;display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="assets/style.css">
 </head>
-<!-- Lightbox -->
-<div id="lightbox" class="lightbox" aria-hidden="true">
-  <img id="lightbox-img" alt="">
-</div>
-<body>
+<body id="top">
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Publication figure" aria-hidden="true">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close figure">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <img id="lightbox-img" alt="">
+  </div>
   <!-- Header -->
   <header class="header">
     <div class="header-inner">
@@ -26,12 +28,18 @@
         <div class="tagline">PhD @ Mohamed bin Zayed University of Artificial Intelligence</div>
       </div>
 
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#research">Research</a>
+        <a href="#updates">Updates</a>
+        <a href="#publications">Publications</a>
+      </nav>
+
       <div class="contact-icons">
         <a href="mailto:shanu.kumar@mbzuai.ac.ae" class="icon-btn" title="Email" aria-label="Email">
           <i class="fa-solid fa-envelope"></i>
         </a>
 
-        <a href="https://scholar.google.com/citations?user=PR_Xi0EAAAAJ&hl=en"
+        <a href="https://scholar.google.com/citations?user=PR_Xi0EAAAAJ&amp;hl=en"
           class="icon-btn" title="Google Scholar" aria-label="Google Scholar"
           target="_blank" rel="noopener">
           <i class="fa-solid fa-graduation-cap"></i>
@@ -60,14 +68,21 @@
     <!-- Intro -->
     <section class="intro">
       <div class="intro-header">
-        <img
-          src="images/profile_pic.jpg"
-          alt="Shanu Kumar"
-          class="profile-img"
-          onerror="this.onerror=null;this.src='images/paper_default.png';"
-        >
+        <div class="profile-wrap">
+          <img
+            src="images/profile_pic.jpg"
+            alt="Shanu Kumar"
+            class="profile-img"
+            onerror="this.onerror=null;this.src='images/paper_default.png';"
+          >
+          <div class="profile-caption">
+            <span>PhD Researcher</span>
+            <span>MBZUAI</span>
+          </div>
+        </div>
 
         <div class="intro-text">
+          <div class="intro-kicker">Multilingual AI <span>·</span> Vision–Language Models <span>·</span> Interpretability</div>
           <h1>About Me</h1>
 
           <div class="bio">
@@ -96,13 +111,13 @@
     </section>
 
     <!-- Research -->
-    <section class="section">
-      <div class="section-head" onclick="toggleSection(this)">
+    <section id="research" class="section">
+      <button class="section-head" type="button" aria-expanded="true">
         <h2>Current Research Focus</h2>
-        <span class="toggle-btn">Hide</span>
-      </div>
+        <span class="toggle-btn" aria-hidden="true"><i class="fa-solid fa-chevron-up"></i></span>
+      </button>
 
-      <div class="section-content" style="max-height: 1200px;">
+      <div class="section-content">
         <div class="section-content-inner">
           <div class="research-item">
             <h3>Improving Visual Alignment in Vision–Language Models</h3>
@@ -124,14 +139,14 @@
     </section>
 
 <!-- Updates -->
-<section class="section">
-  <div class="section-head" onclick="toggleSection(this)">
+<section id="updates" class="section">
+  <button class="section-head" type="button" aria-expanded="true">
     <h2>Recent Updates</h2>
-    <span class="toggle-btn">Hide</span>
-  </div>
+    <span class="toggle-btn" aria-hidden="true"><i class="fa-solid fa-chevron-up"></i></span>
+  </button>
 
   <!-- open by default -->
-  <div class="section-content" style="max-height: 1000px;">
+  <div class="section-content">
     <div class="section-content-inner">
       <!-- SCROLL BOX -->
       <div class="updates-box">
@@ -206,14 +221,14 @@
 </section>
 
     <!-- Publications -->
-<section class="section">
-  <div class="section-head" onclick="toggleSection(this)">
+<section id="publications" class="section">
+  <button class="section-head" type="button" aria-expanded="true">
     <h2>Publications</h2>
-    <span class="toggle-btn">Hide</span>
-  </div>
+    <span class="toggle-btn" aria-hidden="true"><i class="fa-solid fa-chevron-up"></i></span>
+  </button>
 
   <!-- open by default -->
-  <div class="section-content" style="max-height: 9000px;">
+  <div class="section-content">
     <div class="section-content-inner">
 
       <div class="pub-year">2026</div>
@@ -534,7 +549,17 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="footer-inner">© 2026 Shanu Kumar</div>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-name">Shanu Kumar</div>
+        <div class="footer-note">PhD Researcher · MBZUAI</div>
+      </div>
+      <a class="footer-top" href="#top" aria-label="Back to top">
+        <span>Back to top</span>
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+      </a>
+      <div class="footer-copy">© 2026</div>
+    </div>
   </footer>
 
   <script src="assets/site.js"></script>
