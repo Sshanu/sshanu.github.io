@@ -107,6 +107,8 @@ function applyVenueColors() {
       "COLING": "conf-coling",
       "WWW": "conf-www",
       "AACL": "conf-aacl",
+      "EMNLP": "conf-emnlp",
+      "TMLR": "conf-tmlr",
       "ARXIV": "conf-arxiv"
     };
 

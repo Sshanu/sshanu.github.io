@@ -491,6 +491,20 @@ body {
   font-weight: 750;
 }
 
+.venue-badge.conf-emnlp{
+  background: rgba(47, 95, 139, 0.16);
+  border-color: rgba(47, 95, 139, 0.28);
+  color: #234a6b;
+  font-weight: 900;
+}
+
+.venue-badge.conf-tmlr{
+  background: rgba(201, 139, 99, 0.16);
+  border-color: rgba(201, 139, 99, 0.30);
+  color: #7a3d00;
+  font-weight: 900;
+}
+
 /* arXiv */
 .venue-badge.conf-arxiv{
   background: rgba(17, 24, 39, 0.06);
