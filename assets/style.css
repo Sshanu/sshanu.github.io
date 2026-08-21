@@ -3,24 +3,24 @@
   --serif: "Source Serif 4", Georgia, serif;
   --sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
-  --blue: #86a9d1;
-  --blue-deep: #173f63;
-  --blue-ink: #285b86;
-  --blue-soft: #edf4fb;
-  --copper: #bf7048;
-  --copper-deep: #8d4829;
-  --copper-soft: #f8ebe3;
+  --blue: #2f747b;
+  --blue-deep: #123f46;
+  --blue-ink: #1f6972;
+  --blue-soft: #e9f4f3;
+  --copper: #e1785e;
+  --copper-deep: #a94d3b;
+  --copper-soft: #fbece8;
 
-  --ink: #18222d;
-  --text: #33404c;
-  --muted: #697580;
+  --ink: #17282b;
+  --text: #34474a;
+  --muted: #687b7d;
   --paper: #ffffff;
-  --canvas: #fbfcfe;
-  --line: #dce3e9;
-  --line-strong: #c8d2dc;
+  --canvas: #f8fbfa;
+  --line: #d9e6e4;
+  --line-strong: #bfd4d1;
 
-  --shadow-soft: 0 10px 30px rgba(31, 63, 92, 0.07);
-  --shadow-photo: 0 24px 60px rgba(23, 63, 99, 0.16);
+  --shadow-soft: 0 12px 32px rgba(18, 63, 70, 0.08);
+  --shadow-photo: 0 26px 64px rgba(18, 63, 70, 0.18);
 }
 
 * {
@@ -142,6 +142,7 @@ button {
   bottom: 3px;
   left: 0;
   height: 2px;
+  border-radius: 2px;
   background: var(--copper-deep);
   content: "";
   transform: scaleX(0);
@@ -173,7 +174,7 @@ button {
   align-items: center;
   justify-content: center;
   border: 1px solid rgba(255, 255, 255, 0.23);
-  border-radius: 6px;
+  border-radius: 8px;
   background: rgba(255, 255, 255, 0.12);
   color: #fff;
   font-family: var(--sans);
@@ -218,9 +219,10 @@ button {
   position: absolute;
   inset: 58px -28px 24px 210px;
   z-index: -1;
-  border: 1px solid rgba(134, 169, 209, 0.24);
+  border: 1px solid rgba(47, 116, 123, 0.2);
   border-radius: 8px;
   background: var(--blue-soft);
+  box-shadow: 0 20px 60px rgba(18, 63, 70, 0.045);
   content: "";
 }
 
@@ -243,22 +245,24 @@ button {
   top: 0;
   left: 0;
   z-index: -1;
-  width: 104px;
-  height: 104px;
-  border-top: 4px solid var(--copper);
-  border-left: 4px solid var(--copper);
+  width: 138px;
+  height: 154px;
+  border: 1px solid rgba(225, 120, 94, 0.28);
+  border-radius: 8px;
+  background: var(--copper-soft);
   content: "";
 }
 
 .profile-wrap::after {
   position: absolute;
-  right: -12px;
+  right: -10px;
   bottom: 25px;
   z-index: -1;
-  width: 112px;
-  height: 112px;
-  border-right: 4px solid var(--blue-ink);
-  border-bottom: 4px solid var(--blue-ink);
+  width: 138px;
+  height: 146px;
+  border: 1px solid rgba(31, 105, 114, 0.26);
+  border-radius: 8px;
+  background: #cde6e3;
   content: "";
 }
 
@@ -267,7 +271,7 @@ button {
   width: 338px;
   height: 486px;
   border: 1px solid rgba(23, 63, 99, 0.12);
-  border-radius: 6px;
+  border-radius: 8px;
   box-shadow: var(--shadow-photo);
   object-fit: cover;
   object-position: center 25%;
@@ -342,6 +346,7 @@ button {
   left: 0;
   width: 128px;
   height: 4px;
+  border-radius: 4px;
   background: var(--copper);
   content: "";
 }
@@ -413,6 +418,7 @@ button {
   left: 0;
   width: 168px;
   height: 4px;
+  border-radius: 4px;
   background: var(--copper);
   content: "";
 }
@@ -471,7 +477,7 @@ button {
   padding: 29px 28px 25px 35px;
   border: 1px solid var(--line);
   border-left: 4px solid var(--blue-ink);
-  border-radius: 0 8px 8px 0;
+  border-radius: 8px;
   background: var(--paper);
   box-shadow: var(--shadow-soft);
   counter-increment: research;
@@ -630,10 +636,11 @@ button {
   grid-template-columns: 270px minmax(0, 1fr);
   align-items: center;
   gap: 26px;
-  margin: 0;
+  margin: 2px 0;
   padding: 22px 12px;
   border-bottom: 1px solid var(--line);
   border-left: 3px solid transparent;
+  border-radius: 8px;
   transition: background 0.2s ease, border-color 0.2s ease;
 }
 
@@ -648,7 +655,7 @@ button {
   height: 166px;
   overflow: hidden;
   border: 1px solid var(--line-strong);
-  border-radius: 6px;
+  border-radius: 8px;
   background: #fff;
   box-shadow: 0 8px 24px rgba(31, 63, 92, 0.07);
 }
@@ -833,7 +840,7 @@ button {
   max-width: min(1280px, 94vw);
   max-height: 88vh;
   border: 5px solid #fff;
-  border-radius: 6px;
+  border-radius: 8px;
   background: #fff;
   box-shadow: 0 26px 80px rgba(0, 0, 0, 0.38);
 }
