@@ -468,7 +468,6 @@ button {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
-  counter-reset: research;
 }
 
 .research-item {
@@ -480,25 +479,12 @@ button {
   border-radius: 8px;
   background: var(--paper);
   box-shadow: var(--shadow-soft);
-  counter-increment: research;
   overflow: hidden;
   transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .research-item:nth-child(2) {
   border-left-color: var(--copper);
-}
-
-.research-item::after {
-  position: absolute;
-  top: 13px;
-  right: 18px;
-  color: rgba(134, 169, 209, 0.25);
-  content: "0" counter(research);
-  font-family: var(--sans);
-  font-size: 45px;
-  font-weight: 800;
-  line-height: 1;
 }
 
 .research-item:hover {
@@ -510,7 +496,7 @@ button {
 .research-item h3 {
   position: relative;
   z-index: 1;
-  max-width: 83%;
+  max-width: 100%;
   margin-bottom: 13px;
   color: var(--ink);
   font-family: var(--sans);
