@@ -1,555 +1,266 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shanu Kumar</title>
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta name="description" content="Shanu Kumar, PhD student at MBZUAI working on vision–language models: personalization, long-term memory, multi-image reasoning and interpretability.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&amp;display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
 </head>
-<body id="top">
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Publication figure" aria-hidden="true">
-    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close figure">
-      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-    </button>
-    <img id="lightbox-img" alt="">
-  </div>
-  <!-- Header -->
-  <header class="header">
-    <div class="header-inner">
-      <div class="brandblock">
-        <div class="name">Shanu Kumar</div>
-        <div class="tagline">PhD @ Mohamed bin Zayed University of Artificial Intelligence</div>
-      </div>
+<body>
+  <main class="page">
 
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#research">Research</a>
-        <a href="#updates">Updates</a>
-        <a href="#publications">Publications</a>
-      </nav>
-
-      <div class="contact-icons">
-        <a href="mailto:shanu.kumar@mbzuai.ac.ae" class="icon-btn" title="Email" aria-label="Email">
-          <i class="fa-solid fa-envelope"></i>
-        </a>
-
-        <a href="https://scholar.google.com/citations?user=PR_Xi0EAAAAJ&amp;hl=en"
-          class="icon-btn" title="Google Scholar" aria-label="Google Scholar"
-          target="_blank" rel="noopener">
-          <i class="fa-solid fa-graduation-cap"></i>
-        </a>
-
-        <a href="https://github.com/Sshanu" class="icon-btn" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener">
-          <i class="fa-brands fa-github"></i>
-        </a>
-
-        <a href="https://www.linkedin.com/in/sshanu" class="icon-btn" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener">
-          <i class="fa-brands fa-linkedin"></i>
-        </a>
-
-        <a href="https://twitter.com/Sshanukr" class="icon-btn" title="Twitter/X" aria-label="Twitter/X" target="_blank" rel="noopener">
-          <i class="fa-brands fa-x-twitter"></i>
-        </a>
-
-        <!-- CV as TEXT -->
-        <a href="curriculum_vitae.pdf" class="cv-btn" title="CV" aria-label="CV">CV</a>
-      </div>
-    </div>
-  </header>
-
-  <!-- Main -->
-  <main class="container">
-    <!-- Intro -->
     <section class="intro">
-      <div class="intro-header">
-        <div class="profile-wrap">
-          <img
-            src="images/profile_pic.jpg"
-            alt="Shanu Kumar"
-            class="profile-img"
-            onerror="this.onerror=null;this.src='images/paper_default.png';"
-          >
-          <div class="profile-caption">
-            <span>PhD Researcher</span>
-            <span>MBZUAI</span>
-          </div>
+      <div class="intro-text">
+        <h1 class="name">Shanu Kumar</h1>
+        <p>
+          I am a second-year PhD student in the Alma group at <a href="https://mbzuai.ac.ae/" target="_blank" rel="noopener">MBZUAI</a>, advised by
+          <a href="https://mbzuai.ac.ae/study/faculty/yova-kementchedjhieva/" target="_blank" rel="noopener">Yova Kementchedjhieva</a> and
+          <a href="https://mbzuai.ac.ae/study/faculty/kentaro-inui/" target="_blank" rel="noopener">Kentaro Inui</a>.
+          I work on vision–language models, mainly on personalization and interpretability.
+          My thesis is on assistants that learn about people from their photo galleries.
+        </p>
+        <p>
+          Before my PhD, I spent six years at Microsoft as a Data &amp; Applied Scientist (2019–2025), where I worked with
+          <a href="https://mbzuai.ac.ae/study/faculty/monojit-choudhury/" target="_blank" rel="noopener">Monojit Choudhury</a> and
+          <a href="https://people.iith.ac.in/sdandapat/index.html" target="_blank" rel="noopener">Sandipan Dandapat</a> on multilingual NLP,
+          including models for text that mixes languages, and with
+          <a href="https://www.microsoft.com/en-us/research/people/gmanish/" target="_blank" rel="noopener">Manish Gupta</a> on automatic prompt optimization.
+          I did my B.Tech. in Electrical Engineering at IIT Kanpur, where I received the Silver Medal and wrote my first CVPR paper with
+          <a href="https://vinaypn.github.io/" target="_blank" rel="noopener">Vinay P. Namboodiri</a>.
+        </p>
+        <p class="aside">Outside research, I enjoy trekking and photography.</p>
+        <p class="contact">
+          <a href="mailto:shanu.kumar@mbzuai.ac.ae">Email</a> &nbsp;/&nbsp;
+          <a href="curriculum_vitae.pdf">CV</a> &nbsp;/&nbsp;
+          <a href="https://scholar.google.com/citations?user=PR_Xi0EAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> &nbsp;/&nbsp;
+          <a href="https://github.com/Sshanu" target="_blank" rel="noopener">GitHub</a> &nbsp;/&nbsp;
+          <a href="https://www.linkedin.com/in/sshanu" target="_blank" rel="noopener">LinkedIn</a> &nbsp;/&nbsp;
+          <a href="https://twitter.com/Sshanukr" target="_blank" rel="noopener">X</a>
+        </p>
+        <p class="open">I am open to research internships and collaborations. Feel free to <a href="mailto:shanu.kumar@mbzuai.ac.ae">email me</a>.</p>
+      </div>
+      <div class="intro-photo">
+        <img src="images/profile_pic.jpg" alt="Shanu Kumar">
+      </div>
+    </section>
+
+    <section>
+      <h2>Research</h2>
+      <p>
+        <strong>Personal assistants that learn from photos.</strong>
+        I build assistants that learn about a person from their photo gallery, such as who the people in their life are, what they like,
+        and how this changes over the years. Nobody labels any of this, so the assistant has to work it out from the photos.
+      </p>
+      <p>
+        <strong>How vision–language models compare images.</strong>
+        When a vision–language model gets two images, it compares them by letting the second image look back at the first.
+        I study when this helps and when it hurts, and which differences between images models notice or ignore.
+      </p>
+      <p>
+        <strong>What the language decoder adds.</strong>
+        Vision–language models pass an image through a vision encoder and then a language decoder.
+        I measure how much the decoder adds on top of the encoder, for example when the model reads text in an image that the encoder alone does not recognize.
+      </p>
+    </section>
+
+    <section>
+      <h2>News</h2>
+      <ul class="news">
+        <li><span class="date">Dec 2026</span> Attending <strong>NeurIPS 2026</strong> in Atlanta, 9 to 13 December. Happy to meet and talk research.</li>
+        <li><span class="date">Oct 2026</span> Teaching Assistant for NLP8501 Vision-to-Language Generation at MBZUAI.</li>
+        <li><span class="date">Aug 2026</span> <strong>Litmus (Re)Agent</strong> accepted to <strong>EMNLP 2026</strong> (main conference).</li>
+        <li><span class="date">Aug 2026</span> <strong>Beyond Endpoint Gains</strong> accepted to <strong>Findings of EMNLP 2026</strong>.</li>
+        <li><span class="date">Aug 2026</span> <strong>Attributional Safety Failures in LLMs under Code-Mixed Perturbations</strong> accepted to <strong>TMLR</strong>.</li>
+        <li><span class="date">Aug 2025</span> Started my PhD at <strong>MBZUAI</strong>.</li>
+      </ul>
+    </section>
+
+    <section id="publications" class="pubs selected-only">
+      <h2>Publications</h2>
+      <p class="pub-controls">
+        <button type="button" class="toggle is-active" data-view="selected">Selected</button> /
+        <button type="button" class="toggle" data-view="all">All (17)</button>
+        <span class="eq">* denotes equal contribution</span>
+      </p>
+      <div class="paper is-selected">
+        <a class="thumb" href="images/code_mixed.png" target="_blank" rel="noopener"><img src="images/code_mixed.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://arxiv.org/pdf/2505.14469" target="_blank" rel="noopener">Attributional Safety Failures in LLMs under Code-Mixed Perturbations</a>
+          <div class="authors">Somnath Banerjee, Pratyush Chatterjee, <strong>Shanu Kumar</strong>, Sayan Layek, Parag Agrawal, Rima Hazra, Animesh Mukherjee</div>
+          <div class="venue"><em>Transactions on Machine Learning Research (TMLR), 2026</em></div>
+          <div class="links"><a href="https://arxiv.org/pdf/2505.14469" target="_blank" rel="noopener">paper</a></div>
         </div>
-
-        <div class="intro-text">
-          <div class="intro-kicker">Vision–Language Models <span>·</span> Personalization <span>·</span> Interpretability</div>
-          <h1>About Me</h1>
-
-          <div class="bio">
-            I am a second-year PhD student at <span class="copper">MBZUAI</span>, advised by
-            <a href="https://mbzuai.ac.ae/study/faculty/yova-kementchedjhieva/" target="_blank" rel="noopener"><b>Prof. Yova Kementchedjhieva</b></a>
-            and
-            <a href="https://mbzuai.ac.ae/study/faculty/kentaro-inui/" target="_blank" rel="noopener"><b>Prof. Kentaro Inui</b></a>.
-            I work on vision–language models, with a focus on personalization, long-term memory, multi-image reasoning, and interpretability. My thesis is on assistants that build long-term memory about people from their photo galleries.
-          </div>
-
-          <div class="bio">
-            Previously, I was a Data &amp; Applied Scientist at <span class="copper">Microsoft</span> (2019–2025). I worked closely with
-            <a href="https://mbzuai.ac.ae/study/faculty/monojit-choudhury/" target="_blank" rel="noopener"><b>Prof. Monojit Choudhury</b></a>
-            and
-            <a href="https://people.iith.ac.in/sdandapat/index.html" target="_blank" rel="noopener"><b>Prof. Sandipan Dandapat</b></a>
-            on multilingual NLP, building and evaluating models that handle code-mixed input, where people switch languages mid-sentence.
-            I also collaborated with
-            <a href="https://www.microsoft.com/en-us/research/people/gmanish/" target="_blank" rel="noopener"><b>Manish Gupta</b></a>
-            on scaling prompt optimization for industry-scale prompts.
-            I completed my <b>B.Tech.</b> in Electrical Engineering at <span class="copper">IIT Kanpur</span>, where I was awarded the <b>Silver Medal</b>. I worked there under <a href="https://vinaypn.github.io/" target="_blank" rel="noopener"><b>Prof. Vinay P. Namboodiri</b></a>, which led to my first full conference paper at CVPR.
-            Outside research, I am usually trekking or doing photography, occasionally claiming I am collecting data while mostly just admiring the view.
-            More in my <a href="curriculum_vitae.pdf"><b>CV</b></a>.
-          </div>
+      </div>
+      <div class="paper is-selected">
+        <a class="thumb" href="images/beyond_endpoint.png" target="_blank" rel="noopener"><img src="images/beyond_endpoint.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <span class="papertitle">Beyond Endpoint Gains: A Weight-Delta Audit of Medical Specialization</span>
+          <div class="authors">Praphul Singh, <strong>Shanu Kumar</strong>, Akshat Agarwal</div>
+          <div class="venue"><em>Findings of EMNLP 2026</em></div>
+          
+        </div>
+      </div>
+      <div class="paper is-selected">
+        <a class="thumb" href="images/litmus_reagent.png" target="_blank" rel="noopener"><img src="images/litmus_reagent.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://arxiv.org/abs/2604.08970" target="_blank" rel="noopener">Litmus (Re)Agent: A Benchmark and Agentic System for Predictive Evaluation of Multilingual Models</a>
+          <div class="authors">Avni Mittal, <strong>Shanu Kumar</strong>, Sandipan Dandapat, Monojit Choudhury</div>
+          <div class="venue"><em>EMNLP 2026</em></div>
+          <div class="links"><a href="https://arxiv.org/abs/2604.08970" target="_blank" rel="noopener">paper</a></div>
+        </div>
+      </div>
+      <div class="paper">
+        <a class="thumb" href="images/litmus++.png" target="_blank" rel="noopener"><img src="images/litmus++.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <span class="papertitle">LITMUS++: An Agentic System for Predictive Analysis of Low-Resource Languages Across Tasks and Models</span>
+          <div class="authors">Avni Mittal, <strong>Shanu Kumar</strong>, Sandipan Dandapat, Monojit Choudhury</div>
+          <div class="venue"><em>AACL 2025, System Demonstrations</em></div>
+          
+        </div>
+      </div>
+      <div class="paper is-selected">
+        <a class="thumb" href="images/sculpt.png" target="_blank" rel="noopener"><img src="images/sculpt.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://arxiv.org/abs/2410.20788" target="_blank" rel="noopener">SCULPT: Systematic Tuning of Long Prompts</a>
+          <div class="authors"><strong>Shanu Kumar</strong>, Akhila Yesantarao Venkata, Shubhanshu Khandelwal, Bishal Santra, Parag Agrawal, Manish Gupta</div>
+          <div class="venue"><em>ACL 2025</em></div>
+          <div class="links"><a href="https://arxiv.org/abs/2410.20788" target="_blank" rel="noopener">paper</a></div>
+        </div>
+      </div>
+      <div class="paper is-selected">
+        <a class="thumb" href="images/cultural_sensitivity.png" target="_blank" rel="noopener"><img src="images/cultural_sensitivity.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://arxiv.org/abs/2410.12880" target="_blank" rel="noopener">Navigating the Cultural Kaleidoscope: A Hitchhiker’s Guide to Sensitivity in LLMs</a>
+          <div class="authors">Somnath Banerjee, Sayan Layek, Hari Shrawgi, Rajarshi Mandal, Avik Halder, <strong>Shanu Kumar</strong>, et al.</div>
+          <div class="venue"><em>NAACL 2025</em></div>
+          <div class="links"><a href="https://arxiv.org/abs/2410.12880" target="_blank" rel="noopener">paper</a></div>
+        </div>
+      </div>
+      <div class="paper">
+        <a class="thumb" href="images/safeinfer.png" target="_blank" rel="noopener"><img src="images/safeinfer.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://arxiv.org/abs/2406.12274" target="_blank" rel="noopener">SafeInfer: Context Adaptive Decoding Time Safety Alignment for LLMs</a>
+          <div class="authors">Somnath Banerjee, Soham Tripathy, Sayan Layek, <strong>Shanu Kumar</strong>, Animesh Mukherjee, Rima Hazra</div>
+          <div class="venue"><em>AAAI 2025, AI Alignment Track</em></div>
+          <div class="links"><a href="https://arxiv.org/abs/2406.12274" target="_blank" rel="noopener">paper</a></div>
+        </div>
+      </div>
+      <div class="paper is-selected">
+        <a class="thumb" href="images/uncertainty_cot.png" target="_blank" rel="noopener"><img src="images/uncertainty_cot.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://arxiv.org/abs/2412.00353" target="_blank" rel="noopener">Enhancing Zero-shot CoT Prompting via Uncertainty-Guided Strategy Selection</a>
+          <div class="authors"><strong>Shanu Kumar</strong>, Saish Mendke, Karody Lubna Abdul Rahman, Santosh Kurasa, Parag Agrawal, Sandipan Dandapat</div>
+          <div class="venue"><em>COLING 2025</em> &nbsp;<span class="tag-oral">Oral</span></div>
+          <div class="links"><a href="https://arxiv.org/abs/2412.00353" target="_blank" rel="noopener">paper</a></div>
+        </div>
+      </div>
+      <div class="paper">
+        <a class="thumb" href="images/moderation.png" target="_blank" rel="noopener"><img src="images/moderation.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://arxiv.org/abs/2412.13578" target="_blank" rel="noopener">Socio-Culturally Aware Evaluation Framework for LLM-Based Content Moderation</a>
+          <div class="authors"><strong>Shanu Kumar</strong>, Gauri Kholkar, Saish Mendke, Anubhav Sadana, Parag Agrawal, Sandipan Dandapat</div>
+          <div class="venue"><em>SUMEval Workshop at COLING 2025</em></div>
+          <div class="links"><a href="https://arxiv.org/abs/2412.13578" target="_blank" rel="noopener">paper</a></div>
+        </div>
+      </div>
+      <div class="paper">
+        <a class="thumb" href="images/safer_pretraining.png" target="_blank" rel="noopener"><img src="images/safer_pretraining.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://arxiv.org/abs/2505.02009" target="_blank" rel="noopener">Towards Safer Pretraining: Analyzing and Filtering Harmful Content in Webscale datasets</a>
+          <div class="authors">Sai Krishna Mendu, Harish Yenala, Aditi Gulati, <strong>Shanu Kumar</strong>, Parag Agrawal</div>
+          <div class="venue"><em>IJCAI 2025</em></div>
+          <div class="links"><a href="https://arxiv.org/abs/2505.02009" target="_blank" rel="noopener">paper</a></div>
+        </div>
+      </div>
+      <div class="paper">
+        <a class="thumb" href="images/ditto.png" target="_blank" rel="noopener"><img src="images/ditto.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://aclanthology.org/2023.eacl-main.29.pdf" target="_blank" rel="noopener">DiTTO: A Feature Representation Imitation Approach for improving Cross-Lingual Transfer</a>
+          <div class="authors"><strong>Shanu Kumar</strong>, Soujanya Abbaraju, Sunayana Sitaram, Sandipan Dandapat, Monojit Choudhury</div>
+          <div class="venue"><em>EACL 2023</em></div>
+          <div class="links"><a href="https://aclanthology.org/2023.eacl-main.29.pdf" target="_blank" rel="noopener">paper</a></div>
+        </div>
+      </div>
+      <div class="paper">
+        <a class="thumb" href="images/read.png" target="_blank" rel="noopener"><img src="images/read.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://arxiv.org/abs/2501.08035" target="_blank" rel="noopener">READ: Reinforcement-based Adversarial Learning for Text Classification...</a>
+          <div class="authors">Rohit Sharma*, <strong>Shanu Kumar</strong>*, Avinash Kumar</div>
+          <div class="venue"><em>arXiv preprint, 2023</em></div>
+          <div class="links"><a href="https://arxiv.org/abs/2501.08035" target="_blank" rel="noopener">paper</a></div>
+        </div>
+      </div>
+      <div class="paper">
+        <a class="thumb" href="images/diversity_uncertainty.png" target="_blank" rel="noopener"><img src="images/diversity_uncertainty.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://aclanthology.org/2022.findings-naacl.78.pdf" target="_blank" rel="noopener">“Diversity and Uncertainty in Moderation” are the Key to Data Selection...</a>
+          <div class="authors"><strong>Shanu Kumar</strong>, Sandipan Dandapat, Monojit Choudhury</div>
+          <div class="venue"><em>Findings of NAACL 2022</em></div>
+          <div class="links"><a href="https://aclanthology.org/2022.findings-naacl.78.pdf" target="_blank" rel="noopener">paper</a></div>
+        </div>
+      </div>
+      <div class="paper">
+        <a class="thumb" href="images/mtl_prediction.png" target="_blank" rel="noopener"><img src="images/mtl_prediction.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://aclanthology.org/2022.acl-long.374" target="_blank" rel="noopener">Multi Task Learning For Zero Shot Performance Prediction of Multilingual Models</a>
+          <div class="authors">Kabir Ahuja*, <strong>Shanu Kumar</strong>*, Sandipan Dandapat, Monojit Choudhury</div>
+          <div class="venue"><em>ACL 2022</em> &nbsp;<span class="tag-oral">Oral</span></div>
+          <div class="links"><a href="https://aclanthology.org/2022.acl-long.374" target="_blank" rel="noopener">paper</a></div>
+        </div>
+      </div>
+      <div class="paper">
+        <a class="thumb" href="images/mitigating.png" target="_blank" rel="noopener"><img src="images/mitigating.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://arxiv.org/abs/2107.00727" target="_blank" rel="noopener">Mitigating Uncertainty of Classifier for Unsupervised Domain Adaptation</a>
+          <div class="authors"><strong>Shanu Kumar</strong>, Vinod Kumar Kurmi, Praphul Singh, Vinay P. Namboodiri</div>
+          <div class="venue"><em>arXiv preprint, 2019</em></div>
+          <div class="links"><a href="https://arxiv.org/abs/2107.00727" target="_blank" rel="noopener">paper</a></div>
+        </div>
+      </div>
+      <div class="paper">
+        <a class="thumb" href="images/cvpr_cada.png" target="_blank" rel="noopener"><img src="images/cvpr_cada.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="http://openaccess.thecvf.com/content_CVPR_2019/papers/Kurmi_Attending_to_Discriminative_Certainty_for_Domain_Adaptation_CVPR_2019_paper.pdf" target="_blank" rel="noopener">Attending to Discriminative Certainty for Domain Adaptation</a>
+          <div class="authors">Vinod Kumar Kurmi*, <strong>Shanu Kumar</strong>*, Vinay P. Namboodiri</div>
+          <div class="venue"><em>CVPR 2019</em></div>
+          <div class="links"><a href="http://openaccess.thecvf.com/content_CVPR_2019/papers/Kurmi_Attending_to_Discriminative_Certainty_for_Domain_Adaptation_CVPR_2019_paper.pdf" target="_blank" rel="noopener">paper</a></div>
+        </div>
+      </div>
+      <div class="paper">
+        <a class="thumb" href="images/www19.png" target="_blank" rel="noopener"><img src="images/www19.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/paper_default.png';"></a>
+        <div class="paper-text">
+          <a class="papertitle" href="https://dl.acm.org/citation.cfm?id=3313681" target="_blank" rel="noopener">Adversarial Adaptation of Scene Graph Models for Understanding Civic Issues</a>
+          <div class="authors"><strong>Shanu Kumar</strong>, Shubham Atreja, Anjali Singh, Mohit Jain</div>
+          <div class="venue"><em>The Web Conference (WWW) 2019, short paper</em></div>
+          <div class="links"><a href="https://dl.acm.org/citation.cfm?id=3313681" target="_blank" rel="noopener">paper</a></div>
         </div>
       </div>
     </section>
 
-    <!-- Research -->
-    <section id="research" class="section">
-      <button class="section-head" type="button" aria-expanded="true">
-        <h2>Current Research Focus</h2>
-        <span class="toggle-btn" aria-hidden="true"><i class="fa-solid fa-chevron-up"></i></span>
-      </button>
-
-      <div class="section-content">
-        <div class="section-content-inner">
-          <div class="research-item">
-            <h3>Memory and Discovery for Personal Assistants</h3>
-            <p>
-              A photo library never tells an assistant anything, so everything it knows about you has to be <b>discovered</b>.
-              I build <b>long-term memory</b> from personal photo galleries, where the assistant has to work out who people are to the owner,
-              what they like, and how that <b>changes over years</b>.
-            </p>
-          </div>
-
-          <div class="research-item">
-            <h3>How Vision–Language Models Compare Images</h3>
-            <p>
-              Some multi-image papers cut cross-image attention and others boost it, and both report gains.
-              I study how the second image <b>looks back</b> at the first to build the comparison, why that helps or hurts depending on the task,
-              and what models treat as the <b>same thing</b> versus what has <b>changed</b>.
-            </p>
-          </div>
-
-          <div class="research-item">
-            <h3>What the Language Decoder Adds</h3>
-            <p>
-              When a VLM reads text in an image, the vision encoder often does not know what it says, and the <b>decoder</b> works it out.
-              I read the model layer by layer, from the vision encoder into the decoder, to measure what the decoder adds and <b>how it builds it</b>.
-            </p>
-          </div>
-        </div>
-      </div>
+    <section>
+      <h2>Service and Teaching</h2>
+      <p><strong>Reviewer:</strong> CVPR 2026, AAAI 2026, ACL Rolling Review (2023 to present), Communications of the ACM (2026)</p>
+      <p><strong>Teaching Assistant:</strong> NLP8501 Vision-to-Language Generation, MBZUAI, Fall 2026</p>
     </section>
 
-<!-- Updates -->
-<section id="updates" class="section">
-  <button class="section-head" type="button" aria-expanded="true">
-    <h2>Recent Updates</h2>
-    <span class="toggle-btn" aria-hidden="true"><i class="fa-solid fa-chevron-up"></i></span>
-  </button>
-
-  <!-- open by default -->
-  <div class="section-content">
-    <div class="section-content-inner">
-      <!-- SCROLL BOX -->
-      <div class="updates-box">
-
-        <div class="update important">
-          <div class="update-date">Dec. 2026</div>
-          <div class="update-text">
-            Attending <b>NeurIPS 2026</b> in Atlanta, 9 to 13 December. Happy to meet and talk research.
-          </div>
-        </div>
-
-        <div class="update highlight">
-          <div class="update-date">Aug. 2026</div>
-          <div class="update-text">
-            <b>Litmus (Re)Agent</b> was accepted to the <b>EMNLP 2026</b> main conference.
-          </div>
-        </div>
-
-        <div class="update highlight">
-          <div class="update-date">Aug. 2026</div>
-          <div class="update-text">
-            <b>Beyond Endpoint Gains</b> was accepted to <b>EMNLP Findings 2026</b>.
-          </div>
-        </div>
-
-        <div class="update important">
-          <div class="update-date">Aug. 2026</div>
-          <div class="update-text">
-            <b>Attributional Safety Failures in LLMs under Code-Mixed Perturbations</b> was accepted to <b>TMLR 2026</b>.
-          </div>
-        </div>
-
-        <div class="update important">
-          <div class="update-date">Aug. 2026</div>
-          <div class="update-text">
-            Teaching Assistant for <b>NLP8501 Vision-to-Language Generation</b> at MBZUAI.
-          </div>
-        </div>
-
-        <div class="update important">
-          <div class="update-date">Aug. 2025</div>
-          <div class="update-text">
-            Joined <b>Mohamed bin Zayed University of Artificial Intelligence</b> as a <b>PhD student</b>.
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-    <!-- Publications -->
-<section id="publications" class="section">
-  <button class="section-head" type="button" aria-expanded="true">
-    <h2>Publications</h2>
-    <span class="toggle-btn" aria-hidden="true"><i class="fa-solid fa-chevron-up"></i></span>
-  </button>
-
-  <!-- open by default -->
-  <div class="section-content">
-    <div class="section-content-inner">
-
-      <div class="pub-year">2026</div>
-
-      <div class="pub">
-        <a href="images/code_mixed.png" class="pub-thumb-link">
-          <img src="images/code_mixed.png" alt="Attributional Safety Failures" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">Attributional Safety Failures in LLMs under Code-Mixed Perturbations</div>
-          <div class="pub-authors">Somnath Banerjee, Pratyush Chatterjee, Shanu Kumar, Sayan Layek, Parag Agrawal, Rima Hazra, Animesh Mukherjee</div>
-          <div class="pub-venue">
-            <span class="venue-badge tier-top">TMLR</span>
-            <span class="venue-meta">Transactions on Machine Learning Research</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://arxiv.org/pdf/2505.14469" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <a href="images/beyond_endpoint.png" class="pub-thumb-link">
-          <img src="images/beyond_endpoint.png" alt="Beyond Endpoint Gains" class="pub-thumbnail pub-thumbnail-contain"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">Beyond Endpoint Gains: A Weight-Delta Audit of Medical Specialization</div>
-          <div class="pub-authors">Praphul Singh, Shanu Kumar, Akshat Agarwal</div>
-          <div class="pub-venue">
-            <span class="venue-badge findings">EMNLP</span>
-            <span class="venue-meta">Findings</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <a href="images/litmus_reagent.png" class="pub-thumb-link">
-          <img src="images/litmus_reagent.png" alt="Litmus (Re)Agent" class="pub-thumbnail pub-thumbnail-contain"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">Litmus (Re)Agent: A Benchmark and Agentic System for Predictive Evaluation of Multilingual Models</div>
-          <div class="pub-authors">Avni Mittal, Shanu Kumar, Sandipan Dandapat, Monojit Choudhury</div>
-          <div class="pub-venue">
-            <span class="venue-badge tier-top">EMNLP</span>
-            <span class="venue-meta">Main</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://arxiv.org/abs/2604.08970" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub-year">2025</div>
-
-      <div class="pub">
-        <a href="images/litmus++.png" class="pub-thumb-link">
-          <img src="images/litmus++.png" alt="LITMUS++" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">LITMUS++: An Agentic System for Predictive Analysis of Low-Resource Languages Across Tasks and Models</div>
-          <div class="pub-authors">Avni Mittal, Shanu Kumar, Sandipan Dandapat, Monojit Choudhury</div>
-          <div class="pub-venue">
-            <span class="venue-badge findings">AACL</span>
-            <span class="venue-meta">Demo</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <a href="images/sculpt.png" class="pub-thumb-link">
-          <img src="images/sculpt.png" alt="SCULPT" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">SCULPT: Systematic Tuning of Long Prompts</div>
-          <div class="pub-authors">Shanu Kumar, Akhila Yesantarao Venkata, Shubhanshu Khandelwal, Bishal Santra, Parag Agrawal, Manish Gupta</div>
-          <div class="pub-venue">
-            <span class="venue-badge tier-top">ACL</span>
-            <span class="venue-meta">Main</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://arxiv.org/abs/2410.20788" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <a href="images/cultural_sensitivity.png" class="pub-thumb-link">
-          <img src="images/cultural_sensitivity.png" alt="Cultural Kaleidoscope" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">Navigating the Cultural Kaleidoscope: A Hitchhiker’s Guide to Sensitivity in LLMs</div>
-          <div class="pub-authors">Somnath Banerjee, Sayan Layek, Hari Shrawgi, Rajarshi Mandal, Avik Halder, Shanu Kumar, et al.</div>
-          <div class="pub-venue">
-            <span class="venue-badge tier-top">NAACL</span>
-            <span class="venue-meta">Main</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://arxiv.org/abs/2410.12880" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <a href="images/safeinfer.png" class="pub-thumb-link">
-          <img src="images/safeinfer.png" alt="SafeInfer" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">SafeInfer: Context Adaptive Decoding Time Safety Alignment for LLMs</div>
-          <div class="pub-authors">Somnath Banerjee, Soham Tripathy, Sayan Layek, Shanu Kumar, Animesh Mukherjee, Rima Hazra</div>
-          <div class="pub-venue">
-            <span class="venue-badge tier-top">AAAI</span>
-            <span class="venue-meta">AI Alignment Track</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://arxiv.org/abs/2406.12274" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <a href="images/uncertainty_cot.png" class="pub-thumb-link">
-          <img src="images/uncertainty_cot.png" alt="Uncertainty-Guided CoT" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">Enhancing Zero-shot CoT Prompting via Uncertainty-Guided Strategy Selection</div>
-          <div class="pub-authors">Shanu Kumar, Saish Mendke, Karody Lubna Abdul Rahman, Santosh Kurasa, Parag Agrawal, Sandipan Dandapat</div>
-          <div class="pub-venue">
-            <span class="venue-badge tier-top">COLING</span>
-            <span class="venue-meta">Oral</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://arxiv.org/abs/2412.00353" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <a href="images/moderation.png" class="pub-thumb-link">
-          <img src="images/moderation.png" alt="Socio-Culturally Aware Moderation" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">Socio-Culturally Aware Evaluation Framework for LLM-Based Content Moderation</div>
-          <div class="pub-authors">Shanu Kumar, Gauri Kholkar, Saish Mendke, Anubhav Sadana, Parag Agrawal, Sandipan Dandapat</div>
-          <div class="pub-venue">
-            <span class="venue-badge workshop">COLING</span>
-            <span class="venue-meta">SUMEval Workshop</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://arxiv.org/abs/2412.13578" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <a href="images/safer_pretraining.png" class="pub-thumb-link">
-          <img src="images/safer_pretraining.png" alt="Towards Safer Pretraining" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">Towards Safer Pretraining: Analyzing and Filtering Harmful Content in Webscale datasets</div>
-          <div class="pub-authors">Sai Krishna Mendu, Harish Yenala, Aditi Gulati, Shanu Kumar, Parag Agrawal</div>
-          <div class="pub-venue">
-            <span class="venue-badge tier-top">IJCAI</span>
-            <span class="venue-meta">Main</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://arxiv.org/abs/2505.02009" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub-year">2023</div>
-
-      <div class="pub">
-        <a href="images/ditto.png" class="pub-thumb-link">
-          <img src="images/ditto.png" alt="DiTTO" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">DiTTO: A Feature Representation Imitation Approach for improving Cross-Lingual Transfer</div>
-          <div class="pub-authors">Shanu Kumar, Soujanya Abbaraju, Sunayana Sitaram, Sandipan Dandapat, Monojit Choudhury</div>
-          <div class="pub-venue">
-            <span class="venue-badge tier-top">EACL</span>
-            <span class="venue-meta">Main</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://aclanthology.org/2023.eacl-main.29.pdf" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <a href="images/read.png" class="pub-thumb-link">
-          <img src="images/read.png" alt="READ" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">READ: Reinforcement-based Adversarial Learning for Text Classification...</div>
-          <div class="pub-authors">Rohit Sharma*, Shanu Kumar*, Avinash Kumar</div>
-          <div class="pub-venue">
-            <span class="venue-badge findings">arXiv</span>
-            <span class="venue-meta">Preprint</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://arxiv.org/abs/2501.08035" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub-year">2022</div>
-
-      <div class="pub">
-        <a href="images/diversity_uncertainty.png" class="pub-thumb-link">
-          <img src="images/diversity_uncertainty.png" alt="Diversity and Uncertainty in Moderation" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">“Diversity and Uncertainty in Moderation” are the Key to Data Selection...</div>
-          <div class="pub-authors">Shanu Kumar, Sandipan Dandapat, Monojit Choudhury</div>
-          <div class="pub-venue">
-            <span class="venue-badge findings">NAACL</span>
-            <span class="venue-meta">Findings</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://aclanthology.org/2022.findings-naacl.78.pdf" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <a href="images/mtl_prediction.png" class="pub-thumb-link">
-          <img src="images/mtl_prediction.png" alt="MTL Zero-shot Performance Prediction" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">Multi Task Learning For Zero Shot Performance Prediction of Multilingual Models</div>
-          <div class="pub-authors">Kabir Ahuja*, Shanu Kumar*, Sandipan Dandapat, Monojit Choudhury</div>
-          <div class="pub-venue">
-            <span class="venue-badge tier-top">ACL</span>
-            <span class="venue-meta">Oral</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://aclanthology.org/2022.acl-long.374" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub-year">2019</div>
-
-      <div class="pub">
-        <a href="images/mitigating.png" class="pub-thumb-link">
-          <img src="images/mitigating.png" alt="Mitigating Uncertainty of Classifier" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">Mitigating Uncertainty of Classifier for Unsupervised Domain Adaptation</div>
-          <div class="pub-authors">Shanu Kumar, Vinod Kumar Kurmi, Praphul Singh, Vinay P. Namboodiri</div>
-          <div class="pub-venue">
-            <span class="venue-badge findings">arXiv</span>
-            <span class="venue-meta">Preprint</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://arxiv.org/abs/2107.00727" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <a href="images/cvpr_cada.png" class="pub-thumb-link">
-          <img src="images/cvpr_cada.png" alt="Attending to Discriminative Certainty" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">Attending to Discriminative Certainty for Domain Adaptation</div>
-          <div class="pub-authors">Vinod Kumar Kurmi*, Shanu Kumar*, Vinay P. Namboodiri</div>
-          <div class="pub-venue">
-            <span class="venue-badge tier-top">CVPR</span>
-            <span class="venue-meta">Poster</span>
-          </div>
-          <div class="pub-links">
-            <a href="http://openaccess.thecvf.com/content_CVPR_2019/papers/Kurmi_Attending_to_Discriminative_Certainty_for_Domain_Adaptation_CVPR_2019_paper.pdf" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <a href="images/www19.png" class="pub-thumb-link">
-          <img src="images/www19.png" alt="Adversarial Adaptation of Scene Graph Models" class="pub-thumbnail"
-               onerror="this.onerror=null;this.src='images/paper_default.png';">
-        </a>
-        <div class="pub-content">
-          <div class="pub-title">Adversarial Adaptation of Scene Graph Models for Understanding Civic Issues</div>
-          <div class="pub-authors">Shanu Kumar, Shubham Atreja, Anjali Singh, Mohit Jain</div>
-          <div class="pub-venue">
-            <span class="venue-badge tier-top">WWW</span>
-            <span class="venue-meta">Short</span>
-          </div>
-          <div class="pub-links">
-            <a href="https://dl.acm.org/citation.cfm?id=3313681" class="pub-link" target="_blank" rel="noopener">[Paper]</a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
+    <footer>Last updated December 2026. Layout inspired by <a href="https://jonbarron.info/" target="_blank" rel="noopener">Jon Barron</a>.</footer>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="footer-inner">
-      <div>
-        <div class="footer-name">Shanu Kumar</div>
-        <div class="footer-note">PhD Researcher · MBZUAI</div>
-      </div>
-      <a class="footer-top" href="#top" aria-label="Back to top">
-        <span>Back to top</span>
-        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
-      </a>
-      <div class="footer-copy">© 2026</div>
-    </div>
-  </footer>
-
-  <script src="assets/site.js"></script>
+  <script>
+    (function () {
+      var section = document.getElementById('publications');
+      document.querySelectorAll('.toggle').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var all = btn.dataset.view === 'all';
+          section.classList.toggle('selected-only', !all);
+          document.querySelectorAll('.toggle').forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
